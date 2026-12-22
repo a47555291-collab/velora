@@ -25,3 +25,12 @@ A separate instrumented test transferred a local storage sentinel and a four-byt
 آزمون با پروفایل جدا انجام شد و دادهٔ شخصی وارد مخزن نشد. معیار، مجموع حافظهٔ خصوصی تعهدشده است. زمان شروع از راه‌اندازی میزبان تا ایجاد تب اول اندازه‌گیری شد و سرعت اینترنت را نشان نمی‌دهد. ۹ فایل محلی سبک به تب اول اضافه شد. تعداد صفحه‌های کروم جداگانه بررسی نشد. نتیجه برای ۱۰ دامنهٔ جدا تضمین نمی‌شود. تب‌های هم‌سایت در صورت توقف فرایند مشترک ممکن است هم‌زمان تحت تأثیر قرار بگیرند.
 
 ارتقا از ۱.۷ به ۱.۸ و بررسی هدفمند داک انجام شد. از ۸٬۲۹۴٬۴۰۰ پیکسل صفحهٔ خانه، ۴۱ پیکسل اختلاف رنگ داشتند. آزمون انتقال داده شامل یک مقدار تنظیمات و یک دادهٔ باینری چهار بایتی در محل ذخیرهٔ تصویر بود. همهٔ افزونه‌ها، نصب روی ویندوز تازه و تمام عملکردها جداگانه آزمایش نشده‌اند.
+## Linux preview validation
+
+The Electron smoke check ran on Windows with a local 43.4.0 test runtime. It loaded the shared shell, opened an HTML fixture, verified its title and checked that two profile sessions were distinct. See tests/electron-windows.json. The distributed Linux runtime is Electron 45.8.2. Linux execution and performance have not been measured. The Ubuntu CI definition is provided for testing on Linux.
+
+نسخهٔ جدید میزبان در ویندوز با Electron نسخهٔ ۴۳ آزمایش شد. بستهٔ لینوکس از نسخهٔ ۴۵ استفاده می‌کند. اجرای لینوکس و مقایسهٔ حافظهٔ آن با کروم تأیید نشده است.
+
+### Debian package inspection
+
+The verified Linux runtime ZIP matched SHA-256 fac4e412c83c71d4fe78c098aba46486db84e76e7511bce28dfe914ee2c737a3. The cross-built Debian package contained 89 payload entries. The archive headers, amd64 metadata, x86-64 ELF header, launch permissions, host, fonts and interface files passed linux/verify.py. This is a structural check. The Linux installer has not been executed on a Debian host.
