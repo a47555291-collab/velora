@@ -1,0 +1,7 @@
+outputs/
+src/dist/
+src/*.exe
+src/InstallTest/
+src/work/
+*.pdb
+*.user

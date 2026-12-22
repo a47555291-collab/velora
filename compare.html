@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velora 1.7 / 1.8</title><style>
+body{background:#0d1424;color:#eef6ff;font:16px system-ui;margin:4vw auto;width:min(94%,1280px)}header{display:flex;justify-content:space-between;align-items:center}
+main{position:relative;overflow:hidden;border-radius:16px;box-shadow:0 15px 55px #0006}img{width:100%;display:block}#old{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}i{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#afffff;box-shadow:0 0 9px #08203f}input{width:100%;accent-color:#84efff}p{color:#bdc9e1}
+</style><header><h2>1.7</h2><strong>Velora · 4K</strong><h2>1.8</h2></header>
+<main><img src="screenshots/home.png" alt="1.8"><img id="old" src="screenshots/before.png" alt="1.7"><i></i></main>
+<input aria-label="Compare versions" type="range" value="50" oninput="old.style.clipPath='inset(0 '+(100-value)+'% 0 0)';document.querySelector('i').style.left=value+'%'">
+<p>Drag to compare the two captures. <span dir="rtl" lang="fa">برای مقایسهٔ تصاویر، نوار را حرکت دهید.</span></p></html>
